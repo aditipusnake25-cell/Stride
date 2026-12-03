@@ -18,7 +18,7 @@ import Profile from "./pages/Profile";
 import "./styles/global.css";
 import "./App.css";
 
-const PROFILE_API = "http://localhost:5000/api/auth/profile";
+const PROFILE_API = "https://stride-backend-isav.onrender.com/api/auth/profile";
 
 function App() {
     const [theme, setTheme] = useState(() =>

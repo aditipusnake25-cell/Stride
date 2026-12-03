@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/Dashboard.css";
 
-const DASHBOARD_API = "http://localhost:5000/api/dashboard";
+const DASHBOARD_API = "https://stride-backend-isav.onrender.com/api/dashboard";
 
 function Dashboard({ user, onNavigate }) {
     const [dashboard, setDashboard] = useState(null);

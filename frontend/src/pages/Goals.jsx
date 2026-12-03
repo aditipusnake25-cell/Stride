@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/Goals.css";
 
-const API_URL = "http://localhost:5000/api/goals";
+const API_URL = "https://stride-backend-isav.onrender.com/api/goals";
 
 function formatInputDate(dateValue) {
     if (!dateValue) return "";

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/Journal.css";
 
-const API_URL = "http://localhost:5000/api/journals";
+const API_URL = "https://stride-backend-isav.onrender.com/api/journals";
 
 function toDateKey(dateValue) {
     if (!dateValue) return "";

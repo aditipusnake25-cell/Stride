@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/Challenges.css";
 
-const API_URL = "http://localhost:5000/api/challenges";
+const API_URL = "https://stride-backend-isav.onrender.com/api/challenges";
 
 function Challenges() {
     const [challenges, setChallenges] = useState([]);

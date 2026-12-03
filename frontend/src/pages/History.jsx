@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/History.css";
 
-const API_URL = "http://localhost:5000/api/history";
+const API_URL = "https://stride-backend-isav.onrender.com/api/history";
 
 function History() {
     const [history, setHistory] = useState([]);

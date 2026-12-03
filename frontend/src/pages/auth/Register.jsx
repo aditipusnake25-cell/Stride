@@ -3,7 +3,7 @@ import AuthVisual from "../../components/common/AuthVisual";
 import ThemeToggle from "../../components/common/ThemeToggle";
 import "../../styles/Auth.css";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://stride-backend-isav.onrender.com/api/auth";
 
 function Register({ onNavigate, theme, onToggleTheme }) {
     const [formData, setFormData] = useState({

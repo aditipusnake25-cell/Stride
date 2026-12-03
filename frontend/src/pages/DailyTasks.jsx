@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import "../styles/Tasks.css";
 
-const TASK_API = "http://localhost:5000/api/tasks";
-const GOAL_API = "http://localhost:5000/api/goals";
+const TASK_API = "https://stride-backend-isav.onrender.com/api/tasks";
+const GOAL_API = "https://stride-backend-isav.onrender.com/api/goals";
 
 function getTodayLocalDate() {
     const today = new Date();

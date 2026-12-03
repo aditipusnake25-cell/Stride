@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/Profile.css";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://stride-backend-isav.onrender.com/api/auth";
 
 function Profile({ onProfileUpdate }) {
     const [profile, setProfile] = useState({
