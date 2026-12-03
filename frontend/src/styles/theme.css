@@ -1,0 +1,950 @@
+:root {
+    font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+body {
+    background: var(--bg-page);
+    color: var(--text-primary);
+}
+
+button,
+input,
+select,
+textarea {
+    color: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--accent-secondary);
+    outline-offset: 2px;
+}
+
+.page-header {
+    align-items: flex-end;
+    margin-bottom: 2px;
+}
+
+.page-header h1,
+.dashboard-heading h1 {
+    color: var(--text-primary);
+    font-size: clamp(24px, 2.4vw, 29px);
+    font-weight: 720;
+    letter-spacing: -0.045em;
+    line-height: 1.18;
+}
+
+.page-header p,
+.dashboard-heading p {
+    margin-top: 6px;
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.card,
+.overview-card,
+.goal-summary-card,
+.task-summary-card,
+.challenge-stat-card,
+.history-stat-card,
+.journal-summary-card {
+    border-color: var(--border-light);
+    border-radius: 12px;
+    background: var(--bg-card);
+    box-shadow: var(--shadow-sm);
+    transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.overview-card:hover,
+.goal-card:hover,
+.challenge-card:hover,
+.journal-entry-card:hover,
+.daily-task-card:hover {
+    border-color: color-mix(in srgb, var(--accent-secondary) 28%, var(--border-light));
+    box-shadow: var(--shadow-md);
+}
+
+.goal-summary-card.highlight,
+.task-summary-card.highlight,
+.challenge-stat-card.highlight,
+.history-stat-card.highlight,
+.journal-summary-card.highlight {
+    border-color: var(--emerald-200);
+    background: var(--emerald-50);
+}
+
+.welcome-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 156px;
+    border: 1px solid rgba(183, 213, 192, 0.34);
+    border-radius: 13px;
+    background:
+        radial-gradient(ellipse at 92% 8%, rgba(232, 175, 192, 0.2), transparent 34%),
+        linear-gradient(112deg, #344b3d 0%, #4d6655 100%);
+    box-shadow: var(--shadow-sm);
+}
+
+.welcome-card::after {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 3px;
+    background: var(--accent-secondary);
+    content: "";
+}
+
+.welcome-card-content,
+.welcome-card-actions {
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-tag {
+    padding: 4px 8px;
+    border: 1px solid rgba(245, 220, 229, 0.34);
+    border-radius: 5px;
+    background: rgba(52, 75, 61, 0.72);
+    color: var(--blush-pink);
+    font-size: 9px;
+    letter-spacing: 0.12em;
+}
+
+.welcome-card-content h2 {
+    color: var(--warm-cream);
+    font-size: clamp(18px, 2.1vw, 22px);
+    letter-spacing: -0.025em;
+}
+
+.welcome-card-content p {
+    color: var(--mint-green);
+    font-size: 12px;
+}
+
+.welcome-action-btn {
+    border: 1px solid rgba(245, 220, 229, 0.42);
+    border-radius: 8px;
+    color: var(--deep-green);
+    background: var(--blush-pink);
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.welcome-action-btn:hover {
+    background: var(--dusty-pink);
+    transform: translateY(-1px);
+}
+
+.overview-card {
+    min-height: 160px;
+    padding: 18px;
+}
+
+.overview-icon {
+    border: 1px solid var(--emerald-200);
+    border-radius: 9px;
+    background: var(--emerald-50);
+    color: var(--accent-secondary);
+}
+
+.overview-badge,
+.goals-count,
+.tasks-badge,
+.journal-today-pill {
+    border: 1px solid var(--emerald-200);
+    border-radius: 6px;
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+}
+
+.overview-badge {
+    padding: 4px 7px;
+    font-size: 10px;
+}
+
+.overview-label,
+.goal-summary-card span,
+.task-summary-card span,
+.challenge-stat-card span,
+.history-stat-card span,
+.journal-summary-card span {
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.015em;
+}
+
+.overview-card h2,
+.goal-summary-card strong,
+.task-summary-card strong,
+.challenge-stat-card strong,
+.history-stat-card strong,
+.journal-summary-card strong {
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.035em;
+}
+
+.overview-card small,
+.history-stat-card small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.progress-overview-card,
+.dashboard-panel,
+.goal-form-card,
+.daily-task-form,
+.journal-form-card,
+.history-progress-card,
+.weekly-progress-section,
+.profile-section {
+    border-radius: 12px;
+}
+
+.panel-header h3,
+.section-head h2,
+.goals-list-section h2,
+.task-list-header h2,
+.goal-form-card h2,
+.daily-task-form h2,
+.journal-form-top h2,
+.profile-section h2 {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+}
+
+.panel-header p,
+.section-head p,
+.form-subtitle,
+.section-subtitle {
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.panel-link-btn {
+    border: 1px solid var(--emerald-200);
+    border-radius: 7px;
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+}
+
+.panel-link-btn:hover {
+    background: var(--emerald-100);
+}
+
+.progress-metric,
+.history-bar-item,
+.dashboard-list-item,
+.mini-challenge-card,
+.panel-empty,
+.weekly-day-card {
+    border-color: var(--border-light);
+    border-radius: 9px;
+    background: var(--bg-subtle);
+}
+
+.progress-track,
+.challenge-progress-track,
+.history-progress-track,
+.weekly-bar-track {
+    background: var(--border-light);
+}
+
+.progress-fill,
+.challenge-progress-fill,
+.history-progress-fill,
+.weekly-bar-fill {
+    background: linear-gradient(90deg, var(--sage-green), var(--dusty-pink));
+}
+
+.weekly-bar-fill {
+    background: linear-gradient(180deg, var(--dusty-pink), var(--sage-green));
+}
+
+.progress-metric-head strong,
+.mini-challenge-top span,
+.progress-details strong,
+.history-progress-heading strong,
+.weekly-day-card strong {
+    color: var(--accent-secondary);
+    font-variant-numeric: tabular-nums;
+}
+
+.item-main h4,
+.mini-challenge-top h4,
+.goal-card h3,
+.challenge-card h3,
+.task-info h3,
+.history-record-top h3 {
+    color: var(--text-primary);
+}
+
+.item-main span,
+.item-main .journal-snippet,
+.task-desc,
+.goal-desc,
+.challenge-desc,
+.challenge-days,
+.history-record-date {
+    color: var(--text-muted);
+}
+
+.journal-date,
+.journal-date-badge,
+.category-badge,
+.challenge-category,
+.task-goal-tag {
+    border: 1px solid var(--emerald-200);
+    border-radius: 6px;
+    background: var(--emerald-50);
+    color: var(--emerald-800) !important;
+}
+
+.mood-pill,
+.journal-mood-badge,
+.history-type-badge {
+    border-color: var(--border-light);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+}
+
+.goal-card,
+.challenge-card,
+.journal-entry-card,
+.daily-task-card,
+.history-record {
+    border: 1px solid var(--border-light);
+    border-radius: 11px;
+    background: var(--bg-card);
+}
+
+.goal-card {
+    min-height: 236px;
+}
+
+.goal-meta-row,
+.challenge-controls,
+.journal-entry-actions {
+    border-color: var(--border-light);
+}
+
+.filter-pill {
+    border-color: var(--border-light);
+    border-radius: 7px;
+    background: var(--bg-card);
+    color: var(--text-secondary);
+}
+
+.filter-pill:hover {
+    border-color: var(--accent-secondary);
+    color: var(--accent-secondary);
+}
+
+.filter-pill.active {
+    border-color: var(--accent-primary);
+    background: var(--accent-primary);
+    color: var(--button-text);
+}
+
+.form-group label,
+.task-field label,
+.journal-field label,
+.profile-form-group label,
+.date-picker-group label,
+.date-filter-field label,
+.progress-label {
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select,
+.task-field input,
+.task-field select,
+.task-field textarea,
+.journal-field textarea,
+.date-picker-group input,
+.date-filter-field input,
+.progress-input,
+.goal-status-select,
+.profile-form-group input {
+    border-color: var(--border-input);
+    border-radius: 8px;
+    background: var(--bg-input);
+    color: var(--text-primary);
+    font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus,
+.task-field input:focus,
+.task-field select:focus,
+.task-field textarea:focus,
+.journal-field textarea:focus,
+.date-picker-group input:focus,
+.date-filter-field input:focus,
+.progress-input:focus,
+.goal-status-select:focus,
+.profile-form-group input:focus {
+    border-color: var(--accent-secondary);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted);
+    opacity: 0.76;
+}
+
+select option {
+    color: var(--text-primary);
+    background: var(--bg-card);
+}
+
+.form-subtitle {
+    margin-bottom: 18px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.welcome-action-btn,
+.theme-toggle {
+    min-height: 38px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 650;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.btn-primary {
+    border: 1px solid var(--accent-primary);
+    background: var(--accent-primary);
+    color: var(--button-text);
+    box-shadow: 0 2px 6px rgba(52, 75, 61, 0.14);
+}
+
+.btn-primary:hover {
+    border-color: var(--accent-hover);
+    background: var(--accent-hover);
+    box-shadow: 0 4px 12px rgba(52, 75, 61, 0.18);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    border-color: var(--border-input);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent-secondary);
+    background: var(--bg-subtle);
+    color: var(--text-primary);
+}
+
+.btn-danger:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled,
+.btn-danger:disabled {
+    box-shadow: none;
+    transform: none;
+}
+
+.goal-status-select.status-pending,
+.task-status-badge.pending,
+.status-pill.pending,
+.history-status-badge.pending,
+.difficulty-medium,
+.priority.medium {
+    border: 1px solid var(--dusty-pink);
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+.goal-status-select.status-in-progress,
+.status-active {
+    border: 1px solid var(--sage-green);
+    background: var(--surface-sage);
+    color: var(--text-primary);
+}
+
+.goal-status-select.status-completed,
+.task-status-badge.completed,
+.status-pill.completed,
+.status-completed,
+.difficulty-easy,
+.priority.low,
+.history-status-badge.completed {
+    border: 1px solid var(--emerald-200);
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+}
+
+.priority.high,
+.difficulty-hard {
+    border: 1px solid var(--dusty-pink);
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+.no-goals-notice,
+.daily-rule-note {
+    border-color: var(--dusty-pink);
+    border-radius: 8px;
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+.reflection-intro-card {
+    border-color: var(--emerald-200);
+    border-radius: 10px;
+    background: var(--emerald-50);
+}
+
+.reflection-intro-card h3 {
+    color: var(--emerald-800);
+}
+
+.reflection-intro-card p,
+.journal-entry-block p,
+.history-journal-details p,
+.history-task-goal {
+    color: var(--text-secondary);
+}
+
+.journal-entry-block.subtle {
+    border-color: var(--border-light);
+    background: var(--bg-subtle);
+}
+
+.mood-option {
+    border-color: var(--border-light);
+    background: var(--bg-subtle);
+    color: var(--text-secondary);
+}
+
+.mood-option:hover,
+.mood-option.selected {
+    border-color: var(--accent-secondary);
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+    box-shadow: none;
+}
+
+.task-checkbox {
+    accent-color: var(--accent-secondary);
+}
+
+.daily-task-card.is-completed {
+    background: var(--bg-subtle);
+}
+
+.weekly-day-card {
+    border-radius: 9px;
+}
+
+.history-record-icon.task,
+.history-record-icon.journal {
+    border: 1px solid var(--emerald-200);
+    border-radius: 9px;
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+    font-size: 12px;
+}
+
+.history-record-icon.journal {
+    border-color: var(--sage-green);
+    background: var(--surface-sage);
+    color: var(--text-primary);
+}
+
+.history-mood-badge {
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+.status-banner.success {
+    border-color: var(--sage-green);
+    background: var(--surface-sage);
+    color: var(--text-primary);
+}
+
+.status-banner.error,
+.auth-page .auth-error {
+    border-color: rgba(201, 88, 88, 0.35);
+    background: rgba(156, 58, 58, 0.13);
+    color: #e7a0a0;
+}
+
+.loading-state,
+.empty-state-card {
+    border-color: var(--border-light);
+    border-radius: 11px;
+    background: var(--bg-card);
+    box-shadow: var(--shadow-sm);
+}
+
+.empty-state-icon {
+    display: none;
+}
+
+.empty-state-card h3 {
+    font-size: 15px;
+    font-weight: 650;
+}
+
+.loading-state p,
+.empty-state-card p {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.profile-hero-card {
+    border-color: var(--border-light);
+    background: linear-gradient(120deg, var(--bg-card), var(--surface-sage));
+}
+
+.profile-hero-avatar {
+    border: 1px solid var(--emerald-200);
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+    box-shadow: none;
+}
+
+.profile-hero-info p {
+    color: var(--text-muted);
+}
+
+.member-since {
+    border: 1px solid var(--emerald-200);
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+}
+
+.auth-page .auth-success {
+    border-color: var(--emerald-200);
+    background: var(--emerald-50);
+    color: var(--emerald-800);
+}
+
+.theme-toggle {
+    display: inline-flex;
+    min-width: 38px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 10px;
+    border: 1px solid var(--border-light);
+    color: var(--text-secondary);
+    background: var(--bg-card);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.theme-toggle:hover {
+    border-color: var(--accent-secondary);
+    color: var(--text-primary);
+    background: var(--bg-subtle);
+}
+
+.theme-toggle svg {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+}
+
+.theme-toggle span {
+    font-size: 11px;
+}
+
+:root[data-theme="light"] .status-banner.error,
+:root[data-theme="light"] .auth-page .auth-error {
+    border-color: #f1caca;
+    background: #fff3f2;
+    color: #9a3e3e;
+}
+
+:root[data-theme="light"] .no-goals-notice,
+:root[data-theme="light"] .daily-rule-note {
+    border-color: var(--dusty-pink);
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+:root[data-theme="light"] .goal-status-select.status-pending,
+:root[data-theme="light"] .task-status-badge.pending,
+:root[data-theme="light"] .status-pill.pending,
+:root[data-theme="light"] .history-status-badge.pending,
+:root[data-theme="light"] .difficulty-medium,
+:root[data-theme="light"] .priority.medium {
+    border-color: var(--dusty-pink);
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+:root[data-theme="light"] .goal-status-select.status-in-progress,
+:root[data-theme="light"] .status-active {
+    border-color: var(--sage-green);
+    background: var(--surface-sage);
+    color: var(--text-primary);
+}
+
+:root[data-theme="light"] .priority.high,
+:root[data-theme="light"] .difficulty-hard {
+    border-color: var(--dusty-pink);
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+:root[data-theme="light"] .history-record-icon.journal {
+    border-color: var(--sage-green);
+    background: var(--surface-sage);
+    color: var(--text-primary);
+}
+
+:root[data-theme="light"] .history-mood-badge {
+    background: var(--surface-pink);
+    color: var(--text-primary);
+}
+
+@media (max-width: 760px) {
+    .page-header {
+        align-items: flex-start;
+    }
+
+    .goals-summary-grid,
+    .history-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .challenge-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .challenge-stat-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 560px) {
+    .page-header h1,
+    .dashboard-heading h1 {
+        font-size: 23px;
+    }
+
+    .page-header p,
+    .dashboard-heading p {
+        font-size: 12px;
+    }
+
+    .dashboard-heading {
+        align-items: flex-start;
+    }
+
+    .dashboard-quick-actions {
+        width: 100%;
+    }
+
+    .dashboard-quick-actions button {
+        flex: 1;
+    }
+
+    .overview-grid,
+    .goals-summary-grid,
+    .daily-task-summary,
+    .challenge-summary,
+    .history-overview,
+    .journal-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .challenge-stat-card:last-child {
+        grid-column: auto;
+    }
+
+    .overview-card {
+        min-height: 145px;
+        padding: 14px;
+    }
+
+    .overview-card h2 {
+        font-size: 25px;
+    }
+
+    .overview-card small {
+        font-size: 10px;
+    }
+
+    .goal-summary-card,
+    .task-summary-card,
+    .challenge-stat-card,
+    .history-stat-card,
+    .journal-summary-card {
+        padding: 14px;
+    }
+
+    .goal-summary-card strong,
+    .task-summary-card strong,
+    .challenge-stat-card strong,
+    .history-stat-card strong,
+    .journal-summary-card strong {
+        font-size: 22px;
+    }
+
+    .welcome-card {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .welcome-card-actions {
+        width: 100%;
+    }
+
+    .welcome-action-btn {
+        width: 100%;
+    }
+
+    .progress-overview-card,
+    .dashboard-panel,
+    .goal-form-card,
+    .daily-task-form,
+    .journal-form-card,
+    .history-progress-card,
+    .weekly-progress-section,
+    .profile-section {
+        padding: 17px;
+    }
+
+    .goals-list-header,
+    .task-list-header,
+    .history-records-header {
+        align-items: flex-start;
+    }
+
+    .goal-filters,
+    .task-filters,
+    .history-type-filters {
+        width: 100%;
+        gap: 6px;
+    }
+
+    .filter-pill {
+        padding: 6px 9px;
+        font-size: 11px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .task-form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .journal-form-top {
+        flex-direction: column;
+    }
+
+    .date-picker-group,
+    .date-picker-group input {
+        width: 100%;
+    }
+
+    .history-filters {
+        align-items: stretch;
+        padding: 15px;
+    }
+
+    .date-filter-field {
+        min-width: 100%;
+    }
+
+    .history-filters .btn-secondary {
+        width: 100%;
+    }
+
+    .weekly-progress-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .weekly-day-card {
+        padding: 11px 5px;
+    }
+
+    .weekly-day-name,
+    .weekly-day-card small {
+        font-size: 10px;
+    }
+
+    .weekly-bar-track {
+        height: 72px;
+    }
+
+    .daily-task-card {
+        padding: 15px;
+    }
+
+    .daily-task-actions {
+        justify-content: flex-start;
+    }
+
+}
+
+@media (max-width: 370px) {
+    .profile-chip {
+        display: none;
+    }
+
+    .topbar-actions {
+        margin-left: auto;
+    }
+
+    .overview-grid,
+    .goals-summary-grid,
+    .daily-task-summary,
+    .challenge-summary,
+    .history-overview,
+    .journal-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
