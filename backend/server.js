@@ -22,7 +22,7 @@ const app = express();
 
 // Security and request middleware
 app.use(cors({
-    origin: process.env.CLIENT_URL || "http://localhost:5174"
+    origin: process.env.CLIENT_URL || "https://stride-6s2c-c98uysqmi-aditipusnake25-cell.vercel.app"
 }));
 
 app.use(express.json({ limit: "10kb" }));
