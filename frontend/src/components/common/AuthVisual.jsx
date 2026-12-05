@@ -8,10 +8,10 @@ function AuthVisual() {
                 <span className="auth-visual-kicker">
                     A little progress, every day
                 </span>
-                <h2>Every little step takes you somewhere.</h2>
+                <h2>Grow together, one step at a time.</h2>
                 <p>
-                    Stride helps you make time for your goals, build better habits,
-                    and notice how much you grow along the way.
+                    Stride gives students a shared space to set goals, learn together,
+                    reflect, and support each other's progress.
                 </p>
 
                 <div className="auth-illustration" aria-hidden="true">

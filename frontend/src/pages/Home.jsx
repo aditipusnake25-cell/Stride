@@ -16,7 +16,7 @@ const features = [
     {
         icon: "challenges",
         title: "Challenges",
-        description: "Build momentum with structured challenges and steady practice."
+        description: "Take on shared challenges and celebrate progress along the way."
     },
     {
         icon: "learning",
@@ -180,8 +180,8 @@ function Home({ onNavigate, theme, onToggleTheme }) {
                                 <span>Big Progress.</span>
                             </h1>
                             <p className="landing-hero-description">
-                                Your personal space to set goals, build better habits,
-                                learn new things and track your everyday growth.
+                                A student-focused space to set goals, learn together,
+                                share progress and support each other's growth.
                             </p>
                             <div className="landing-hero-actions">
                                 <button
@@ -266,14 +266,13 @@ function Home({ onNavigate, theme, onToggleTheme }) {
                             <p className="landing-section-label">A space to grow</p>
                             <h2>What is Stride?</h2>
                             <p>
-                                Stride is a personal growth tracker made for student life.
-                                It brings your goals, daily actions, learning and reflections
-                                together in one calm, organized space.
+                                Stride is a student growth platform for goals, learning,
+                                reflection and meaningful progress. It brings the tools
+                                for your next step into one calm, organized space.
                             </p>
                             <p>
-                                Stay focused on what matters, build consistency at a
-                                sustainable pace, and look back to see how far your small
-                                steps have taken you.
+                                Stay focused on what matters, keep learning at your own
+                                pace, and look back to recognize how far you have come.
                             </p>
                         </div>
                         <div className="landing-about-card">

@@ -22,7 +22,7 @@ const PROFILE_API = "https://stride-backend-isav.onrender.com/api/auth/profile";
 
 function App() {
     const [theme, setTheme] = useState(() =>
-        localStorage.getItem("stride-theme") === "light" ? "light" : "dark"
+        document.documentElement.dataset.theme === "dark" ? "dark" : "light"
     );
     const [isAuthenticated, setIsAuthenticated] = useState(
         Boolean(localStorage.getItem("stride-token"))
@@ -33,12 +33,31 @@ function App() {
     const [user, setUser] = useState(null);
 
     useEffect(() => {
+        let frameId = 0;
+        const handlePointerMove = (event) => {
+            if (event.pointerType !== "mouse") {
+                return;
+            }
+
+            cancelAnimationFrame(frameId);
+            frameId = requestAnimationFrame(() => {
+                const root = document.documentElement;
+                root.style.setProperty("--pointer-x", `${event.clientX}px`);
+                root.style.setProperty("--pointer-y", `${event.clientY}px`);
+            });
+        };
+
+        window.addEventListener("pointermove", handlePointerMove, { passive: true });
+
+        return () => {
+            window.removeEventListener("pointermove", handlePointerMove);
+            cancelAnimationFrame(frameId);
+        };
+    }, []);
+
+    useEffect(() => {
         document.documentElement.dataset.theme = theme;
         localStorage.setItem("stride-theme", theme);
-        const themeColor = document.querySelector('meta[name="theme-color"]');
-        if (themeColor) {
-            themeColor.content = theme === "dark" ? "#344B3D" : "#FAF7F3";
-        }
     }, [theme]);
 
     const toggleTheme = () => {

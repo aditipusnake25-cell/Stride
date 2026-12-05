@@ -5,8 +5,8 @@
 }
 
 .goals-count {
-    background: var(--emerald-100);
-    color: var(--emerald-800);
+    background: var(--bg);
+    color: var(--text);
     padding: 9px 16px;
     border-radius: 999px;
     font-weight: 700;
@@ -20,8 +20,8 @@
 }
 
 .goal-summary-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: var(--radius-md);
     padding: 16px 18px;
     display: flex;
@@ -38,16 +38,16 @@
 
 .goal-summary-card strong {
     font-size: 24px;
-    color: var(--text-primary);
+    color: var(--text);
 }
 
 .goal-summary-card.highlight {
-    background: var(--emerald-50);
-    border-color: var(--emerald-200);
+    background: var(--bg);
+    border-color: var(--border);
 }
 
 .goal-summary-card.highlight strong {
-    color: var(--emerald-700);
+    color: var(--secondary);
 }
 
 .goal-form-card {
@@ -58,7 +58,7 @@
 .goals-list-section h2 {
     font-size: 18px;
     font-weight: 700;
-    color: var(--text-primary);
+    color: var(--text);
 }
 
 .form-subtitle {
@@ -76,7 +76,7 @@
 }
 
 .form-group label {
-    color: var(--text-secondary);
+    color: var(--text-muted);
     font-size: 13px;
     font-weight: 600;
 }
@@ -86,11 +86,11 @@
 .form-group select {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid var(--border-input);
+    border: 1px solid var(--border);
     border-radius: 8px;
     outline: none;
-    background: var(--bg-input);
-    color: var(--text-primary);
+    background: var(--surface);
+    color: var(--text);
     font-size: 13px;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -98,8 +98,8 @@
 .form-group input:focus,
 .form-group textarea:focus,
 .form-group select:focus {
-    border-color: var(--emerald-700);
-    box-shadow: 0 0 0 3px rgba(183, 213, 192, 0.28);
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--text) 14%, transparent);
 }
 
 .form-group textarea {
@@ -138,9 +138,9 @@
 }
 
 .filter-pill {
-    border: 1px solid var(--border-light);
-    background: var(--bg-card);
-    color: var(--text-secondary);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
     padding: 6px 14px;
     border-radius: 999px;
     font-size: 12px;
@@ -150,14 +150,14 @@
 }
 
 .filter-pill:hover {
-    border-color: var(--emerald-600);
-    color: var(--emerald-700);
+    border-color: var(--primary);
+    color: var(--secondary);
 }
 
 .filter-pill.active {
-    background: var(--emerald-700);
-    border-color: var(--emerald-700);
-    color: var(--button-text);
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--text);
 }
 
 .goals-grid {
@@ -187,8 +187,8 @@
 }
 
 .category-badge {
-    background: var(--emerald-50);
-    color: var(--emerald-700);
+    background: var(--bg);
+    color: var(--secondary);
     padding: 4px 10px;
     border-radius: 6px;
     font-size: 11px;
@@ -203,22 +203,22 @@
 }
 
 .priority.low {
-    background: var(--surface-sage);
-    color: var(--text-primary);
+    background: var(--mix);
+    color: var(--text);
 }
 
 .priority.medium {
-    background: var(--surface-pink);
-    color: var(--text-primary);
+    background: var(--mix);
+    color: var(--text);
 }
 
 .priority.high {
-    background: var(--surface-pink);
-    color: var(--text-primary);
+    background: var(--mix);
+    color: var(--text);
 }
 
 .goal-card h3 {
-    color: var(--text-primary);
+    color: var(--text);
     font-size: 17px;
     font-weight: 700;
     margin: 14px 0 6px;
@@ -238,7 +238,7 @@
     align-items: center;
     gap: 10px;
     flex-wrap: wrap;
-    border-top: 1px solid var(--border-light);
+    border-top: 1px solid var(--border);
     padding-top: 14px;
     margin-top: 16px;
 }
@@ -254,24 +254,24 @@
     border-radius: 999px;
     font-size: 12px;
     font-weight: 600;
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border);
     cursor: pointer;
     outline: none;
 }
 
 .goal-status-select.status-pending {
-    background: var(--surface-pink);
-    color: var(--text-primary);
+    background: var(--mix);
+    color: var(--text);
 }
 
 .goal-status-select.status-in-progress {
-    background: var(--surface-sage);
-    color: var(--text-primary);
+    background: var(--mix);
+    color: var(--text);
 }
 
 .goal-status-select.status-completed {
-    background: var(--emerald-100);
-    color: var(--emerald-800);
+    background: var(--bg);
+    color: var(--text);
 }
 
 .goal-card-actions {

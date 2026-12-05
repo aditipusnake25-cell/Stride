@@ -1,14 +1,14 @@
 .main-layout {
     display: flex;
     min-height: 100vh;
-    background: var(--bg-page);
+    background: var(--bg);
 }
 
 .sidebar {
     width: 250px;
     min-height: 100vh;
-    background: var(--bg-sidebar);
-    color: var(--text-primary);
+    background: var(--surface);
+    color: var(--text);
     padding: 28px 18px;
     display: flex;
     flex-direction: column;
@@ -26,7 +26,7 @@
 .brand-icon {
     width: 38px;
     height: 38px;
-    background: #047857;
+    background: var(--primary);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -61,7 +61,7 @@
     border: none;
     border-radius: 9px;
     background: transparent;
-    color: var(--text-secondary);
+    color: var(--text-muted);
     cursor: pointer;
     text-align: left;
     transition: 0.2s;
@@ -77,14 +77,14 @@
 
 .nav-item:hover,
 .nav-item.active {
-    background: var(--bg-subtle);
-    color: var(--text-primary);
+    background: color-mix(in srgb, var(--secondary) 12%, var(--surface));
+    color: var(--text);
 }
 
 .sidebar-bottom {
     margin-top: auto;
     padding: 15px 10px;
-    border-top: 1px solid var(--border-light);
+    border-top: 1px solid var(--border);
 }
 
 .sidebar-bottom p {
@@ -104,8 +104,8 @@
 
 .topbar {
     height: 85px;
-    background: var(--bg-card);
-    border-bottom: 1px solid var(--border-light);
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
     padding: 0 35px;
     display: flex;
     justify-content: space-between;
@@ -114,7 +114,7 @@
 
 .topbar h3 {
     font-size: 17px;
-    color: var(--text-primary);
+    color: var(--text);
 }
 
 .topbar p {
@@ -132,8 +132,8 @@
 .profile-avatar {
     width: 40px;
     height: 40px;
-    background: var(--surface-pink);
-    color: var(--text-primary);
+    background: var(--primary);
+    color: var(--text);
     border-radius: 50%;
     display: flex;
     align-items: center;

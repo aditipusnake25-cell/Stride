@@ -5,8 +5,8 @@
 }
 
 .journal-today-pill {
-    background: var(--emerald-100);
-    color: var(--emerald-800);
+    background: var(--bg);
+    color: var(--text);
     padding: 8px 15px;
     border-radius: 999px;
     font-size: 13px;
@@ -20,8 +20,8 @@
 }
 
 .journal-summary-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: var(--radius-md);
     padding: 18px 20px;
     display: flex;
@@ -38,24 +38,24 @@
 
 .journal-summary-card strong {
     font-size: 22px;
-    color: var(--text-primary);
+    color: var(--text);
 }
 
 .journal-summary-card.highlight {
-    background: var(--emerald-50);
-    border-color: var(--emerald-200);
+    background: var(--bg);
+    border-color: var(--border);
 }
 
 .journal-summary-card.highlight strong {
-    color: var(--emerald-700);
+    color: var(--secondary);
 }
 
 .reflection-intro-card {
     display: flex;
     align-items: center;
     gap: 14px;
-    background: var(--emerald-50);
-    border: 1px solid var(--emerald-200);
+    background: var(--bg);
+    border: 1px solid var(--border);
     border-radius: var(--radius-md);
     padding: 16px 20px;
 }
@@ -68,13 +68,13 @@
 .reflection-intro-card h3 {
     font-size: 15px;
     font-weight: 700;
-    color: var(--emerald-800);
+    color: var(--text);
     margin-bottom: 2px;
 }
 
 .reflection-intro-card p {
     font-size: 13px;
-    color: var(--text-secondary);
+    color: var(--text-muted);
 }
 
 .journal-form-card {
@@ -93,7 +93,7 @@
 .journal-form-top h2 {
     font-size: 18px;
     font-weight: 700;
-    color: var(--text-primary);
+    color: var(--text);
 }
 
 .date-picker-group {
@@ -105,26 +105,26 @@
 .date-picker-group label {
     font-size: 12px;
     font-weight: 600;
-    color: var(--text-secondary);
+    color: var(--text-muted);
 }
 
 .date-picker-group input {
     padding: 8px 11px;
-    border: 1px solid var(--border-input);
+    border: 1px solid var(--border);
     border-radius: 8px;
     font-size: 13px;
-    color: var(--text-primary);
+    color: var(--text);
     outline: none;
 }
 
 .date-picker-group input:focus {
-    border-color: var(--emerald-700);
+    border-color: var(--secondary);
 }
 
 .daily-rule-note {
-    background: var(--surface-sage);
-    border: 1px solid var(--sage-green);
-    color: var(--text-primary);
+    background: var(--mix);
+    border: 1px solid var(--secondary);
+    color: var(--text);
     padding: 10px 14px;
     border-radius: 8px;
     font-size: 12px;
@@ -142,24 +142,24 @@
 .journal-field label {
     font-size: 13px;
     font-weight: 600;
-    color: var(--text-secondary);
+    color: var(--text-muted);
 }
 
 .journal-field textarea {
     width: 100%;
     padding: 11px 13px;
-    border: 1px solid var(--border-input);
+    border: 1px solid var(--border);
     border-radius: 9px;
     font-size: 13px;
-    color: var(--text-primary);
+    color: var(--text);
     outline: none;
     resize: vertical;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .journal-field textarea:focus {
-    border-color: var(--emerald-700);
-    box-shadow: 0 0 0 3px rgba(183, 213, 192, 0.28);
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--text) 14%, transparent);
 }
 
 .mood-options {
@@ -174,26 +174,26 @@
     align-items: center;
     gap: 5px;
     padding: 12px 8px;
-    border: 1px solid var(--border-light);
-    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    background: var(--bg);
     border-radius: 10px;
     font-size: 12px;
     font-weight: 600;
-    color: var(--text-secondary);
+    color: var(--text-muted);
     cursor: pointer;
     transition: all 0.2s ease;
 }
 
 .mood-option:hover {
-    border-color: var(--emerald-500);
-    background: var(--emerald-50);
+    border-color: var(--primary);
+    background: var(--bg);
 }
 
 .mood-option.selected {
-    background: var(--emerald-100);
-    border-color: var(--emerald-700);
-    color: var(--emerald-800);
-    box-shadow: 0 2px 8px rgba(52, 75, 61, 0.15);
+    background: var(--bg);
+    border-color: var(--secondary);
+    color: var(--text);
+    box-shadow: 0 2px 8px color-mix(in srgb, var(--text) 14%, transparent);
 }
 
 .mood-emoji {
@@ -241,8 +241,8 @@
 .journal-date-badge {
     font-size: 12px;
     font-weight: 700;
-    color: var(--emerald-700);
-    background: var(--emerald-50);
+    color: var(--secondary);
+    background: var(--bg);
     padding: 4px 10px;
     border-radius: 6px;
 }
@@ -250,9 +250,9 @@
 .journal-mood-badge {
     font-size: 12px;
     font-weight: 600;
-    background: var(--bg-subtle);
-    border: 1px solid var(--border-light);
-    color: var(--text-secondary);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
     padding: 4px 10px;
     border-radius: 999px;
 }
@@ -268,16 +268,16 @@
 
 .journal-entry-block p {
     font-size: 13px;
-    color: var(--text-primary);
+    color: var(--text);
     line-height: 1.55;
     white-space: pre-line;
 }
 
 .journal-entry-block.subtle {
-    background: var(--bg-subtle);
+    background: var(--bg);
     padding: 10px 12px;
     border-radius: 8px;
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border);
 }
 
 .journal-entry-actions {
@@ -285,7 +285,7 @@
     gap: 8px;
     margin-top: auto;
     padding-top: 8px;
-    border-top: 1px solid var(--border-light);
+    border-top: 1px solid var(--border);
 }
 
 .journal-entry-actions button {
